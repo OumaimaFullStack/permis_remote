@@ -1,0 +1,69 @@
+.series-container {
+  margin-left: 200px;
+  margin-top: 60px;
+  padding: 24px;
+  background-color: #f9fafb;
+  min-height: 100vh;
+}
+
+.series-main-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #1f2937;
+  margin-top:50px;
+  margin-bottom: 24px;
+}
+
+.series-list {
+  list-style: none;
+  padding: 0;
+}
+
+.series-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.series-title {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.series-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.series-btn {
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.series-btn.preview {
+  background-color: #e0f2fe;
+  color: #0284c7;
+}
+
+.series-btn.preview:hover {
+  background-color: #bae6fd;
+}
+
+.series-btn.download {
+  background-color: #dcfce7;
+  color: #16a34a;
+}
+
+.series-btn.download:hover {
+  background-color: #bbf7d0;
+}

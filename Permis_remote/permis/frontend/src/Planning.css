@@ -1,0 +1,44 @@
+.planning-container{
+    margin-top: 130px;
+    max-width: 800px;
+    width: 100%;
+    margin-left: 220px;
+}
+.planning-container h3{
+    font-size: larger;
+}
+.planning-container button{
+    margin-left: 10px;
+    color: white;
+    background-color:  rgb(161, 40, 40);
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+.planning-container  button:hover {
+    background-color:rgb(130, 30, 30);
+}
+
+.planning-container input{
+    margin-bottom: 20px;
+    background-color: #eeee;
+    padding: 8px;
+    border:  0.5 px solid rgb(48, 47, 47);
+    border-radius: 5px ;
+} 
+.planning-container table th {
+    text-align: center;
+  }
+  .planning-container table {
+    border-collapse: collapse; 
+    width: 100%;
+    border: 1px solid black; 
+  
+  }
+  
+ .planning-container table  th,table td {
+    border: 1px solid black; 
+    padding: 8px;
+    
+  }

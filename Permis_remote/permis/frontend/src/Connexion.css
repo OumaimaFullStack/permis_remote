@@ -1,0 +1,68 @@
+.conn-container {
+    display: flex;
+    justify-content: center;  /* centre horizontalement */
+    align-items: center;
+    margin: 50px auto;  /* centre verticalement */
+    height: 100vh;            /* occupe toute la hauteur de la page */
+    background-color: #ffffff; 
+  }
+  .form{
+      width: 100%;
+      max-width: 400px;
+      padding: 30px;
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    
+    
+  }
+.conn-container h2{
+  font-size: 2rem;
+    text-align: center;
+    color: #333;
+}
+  .conn-container input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background-color: #d9d9d9;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    font-size: 1rem;
+    box-sizing: border-box;
+  }
+  
+  .conn-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: rgb(161, 40, 40);
+    color: white;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+  
+    
+  }
+  
+  .conn-container a{
+    color: rgb(161, 40, 40);
+    text-decoration: none;
+    font-size: 0.9rem;
+  }
+ .pass{
+    
+    display: block;  /* Ou inline-block si tu veux garder la flexibilité du lien */
+    text-align: center;
+    margin-top: 10px; /* Espacement pour le lien, si besoin */
+    width: 100%;  /* Fait en sorte que le lien occupe toute la largeur du parent */
+  }
+  .conn-container button:hover {
+    background-color: rgb(130, 30, 30);
+  }
+   .conn-container p{
+    text-align: center;
+  }
+  
+  

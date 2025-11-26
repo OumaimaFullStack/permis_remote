@@ -1,0 +1,52 @@
+.inscription-container {
+    width: 100%;
+    max-width: 500px;
+    margin: 100px auto;
+    padding: 30px;
+    background-color: #ffffff; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+  }
+  
+  .inscription-container h1 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  .inscription-container input,
+  .inscription-container select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background-color: #d9d9d9;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    font-size: 1rem;
+    box-sizing: border-box;
+  }
+  
+  .inscription-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: rgb(161, 40, 40);
+    color: white;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .inscription-container button:hover {
+    background-color: rgb(130, 30, 30);
+  }
+  
+  .inscription-container input:focus,
+  .inscription-container select:focus {
+    border-color: #162A62;
+    outline: none;
+  }
+  
+ 

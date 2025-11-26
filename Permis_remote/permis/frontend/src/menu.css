@@ -1,0 +1,38 @@
+/* 🗂️ Menu */
+.menu {
+  background-color: rgb(161, 40, 40); /* Couleur de fond du menu */
+  width: 200px;
+  height: 100vh;
+  position: fixed;
+  top: 90px; /* Pour ne pas chevaucher le Header */
+  left: 0; /* Le menu sera à gauche */
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  transition: 0.3s;
+  z-index: 1000; /* Assurez-vous que le menu est toujours au-dessus du contenu */
+}
+
+.menu li {
+  list-style: none;
+  padding: 30px 0;
+}
+
+.menu li a {
+  color: white;
+  text-decoration: none;
+  padding: 15px 0;
+  font-weight: 600;
+  font-size: 14px;
+  display: block;
+}
+
+.menu li a:hover {
+  background-color: #D9D9D9;
+  color: black; /* Changer la couleur au survol pour une meilleure visibilité */
+}
+
+/* Pour garantir que le contenu à droite ne soit pas masqué par le menu */
+.online-container {
+  margin-left: 220px; /* Ajoute un espace à gauche pour laisser place au menu */
+}

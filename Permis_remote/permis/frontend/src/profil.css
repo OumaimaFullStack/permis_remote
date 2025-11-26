@@ -1,0 +1,24 @@
+.profil-container{
+    margin-top: 130px;
+            padding: 20px;
+            max-width: 800px;
+            width: 100%;
+            margin-left: 220px;
+
+}
+.profil-container button {
+    width: 15%;
+    margin-top: 30px;
+    padding: 10px 20px;
+    margin-left: 40px;
+    background-color: rgb(161, 40, 40);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+.profil-container button:hover {
+    background-color:rgb(130, 30, 30);
+}
